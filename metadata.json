@@ -1,0 +1,6 @@
+{
+  "name": "SSC Curriculum Scraping Architect",
+  "description": "A high-velocity scraping configuration generator, Google Dorking vector builder, and JSON data schema visualizer for Bangladesh SSC Science curriculum content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
